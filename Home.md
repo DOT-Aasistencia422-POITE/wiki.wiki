@@ -1,28 +1,40 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Comandos de Ubuntu (bash)</h1>
-<p>Comandos que se escriben en la <strong>terminal de Ubuntu</strong> (<code>Ctrl + Alt + T</code>). Se termina siempre con <code>Enter</code>.</p>
-<p>Volver al inicio: [[Home]] · Ver también: [[Comandos Windows]]</p>
-<p><strong>Cómo leer esta página</strong></p>
-<ul>
-<li>Cada comando tiene: <strong>Para qué sirve</strong>, <strong>Cómo se escribe</strong>, <strong>Cómo leer el resultado</strong> y, cuando hace falta, <strong>Atención</strong>.</li>
-<li>El texto <code>alumno@terminal:~$</code> que aparece al inicio de cada línea se llama <em>prompt</em>: es lo que la terminal muestra, <strong>no se escribe</strong>.</li>
-<li>Entre <code>MAYÚSCULAS</code> y <code>minúsculas</code> hay diferencia: <code>nmcli</code> funciona y <code>NMCLI</code> no.</li>
-</ul>
-<hr>
-<h2>1. Primeros conceptos</h2>
+# Wiki de comandos
 
-Palabra | Qué significa
--- | --
-Terminal | Ventana donde se escriben órdenes en texto.
-sudo | Delante de un comando, lo ejecuta como administrador. Pide la contraseña y, al escribirla, no se ve nada (es normal).
-Pipe \| | Pasa el resultado de un comando al siguiente. A \| B = «lo que sale de A, dárselo a B».
-~ | Atajo para la carpeta personal (/home/usuario).
-Parámetro / opción | Lo que va después del comando y cambia cómo se comporta (-h, -I, -c 2…).
+Comandos que vamos usando, explicados paso a paso para quien recién empieza con redes y consola. Se amplía a medida que aparecen comandos nuevos.
 
+## Páginas
 
-<p>Si un símbolo no sale, probar en un editor de texto para ver qué combinación lo escribe en ese teclado.</p>
-<hr>
-<p><em>Se agregan comandos nuevos a medida que los usamos.</em></p></body></html><!--EndFragment-->
-</body>
-</html>
+- **[[Comandos Ubuntu]]** — comandos de la terminal (bash): identificar equipos, usuarios y permisos, red, discos, archivos, programas, problemas de descarga (repositorios y proxy), todo lo de Fénix y los símbolos difíciles del teclado.
+- **[[Comandos Windows]]** — comandos del Símbolo del sistema (`cmd`) y equivalencias con Ubuntu.
+
+## ¿Con cuál empiezo?
+
+| Situación | Ir a |
+|---|---|
+| Estoy en una computadora de la sala (Ubuntu) | [[Comandos Ubuntu]] |
+| Estoy en mi laptop con Windows | [[Comandos Windows]] |
+| No sé qué significa una palabra (IP, MAC, puerto…) | Glosario, más abajo |
+| `apt` no descarga o el instalador falla | [[Comandos Ubuntu]], sección «Si algo no descarga» |
+| Me dice «no está en el archivo sudoers» | [[Comandos Ubuntu]], sección «Usuarios y permisos» |
+
+---
+
+## Glosario de redes
+
+| Término | Explicación sencilla |
+|---|---|
+| **IP** | «Dirección» de un equipo en la red. Ej.: `192.168.5.11`. |
+| **Máscara / `/26`** | Dice cuántos equipos caben en la red. `/26` = hasta 62 equipos (`.1` a `.62`). |
+| **MAC** | Número de serie de la placa de red; no cambia. Se usa para identificar cada máquina y para encenderla por red. |
+| **Router** | Aparato que conecta la red de la sala con otras redes e internet. En la sala: `192.168.5.1`. |
+| **Switch** | Aparato al que se enchufan los cables de red de las máquinas. |
+| **DHCP** | El router reparte las IP automáticamente. Por eso una IP puede cambiar; se evita *reservándola* para un equipo. |
+| **Cable (ethernet) / wifi** | Dos formas de conectarse. Para Fénix y para encender por red conviene el cable. |
+| **Wake-on-LAN** | Encender un equipo apagado enviándole una señal por la red. Hay que activarlo en el BIOS. |
+| **Puerto** | «Puerta» numerada de un equipo. La consola de Fénix usa la `7480`. |
+| **Firewall** | Filtro que bloquea o permite conexiones. |
+| **overlayroot** | Programa de Ubuntu que protege el disco: los cambios se guardan en una capa temporal y desaparecen al reiniciar. |
+| **Agente / consola (Fénix)** | El agente es el programa que corre en cada equipo; la consola es el panel web desde el que se controlan todos. |
+| **Proxy** | Intermediario por el que algunas redes hacen salir el tráfico a internet. Si el navegador navega pero la terminal no, suele haber uno. |
+| **Repositorio / espejo** | Sitio desde el que `apt` descarga programas. Si el configurado no responde, `apt update` da `Err:`. |
+| **Capa temporal** | Espacio donde se acumulan los cambios de un equipo protegido hasta que reinicia. |
