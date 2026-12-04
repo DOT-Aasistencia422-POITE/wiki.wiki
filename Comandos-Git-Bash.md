@@ -8,14 +8,16 @@
 <p>Git Bash es una terminal parecida a la de Ubuntu: <code>ls</code>, <code>cd</code> y <code>pwd</code> funcionan igual. Distingue <strong>mayúsculas de minúsculas</strong> en los nombres de archivos y carpetas.</p>
 </blockquote>
 <hr>
-<h2>La idea en tres palabras</h2>
-<p>Subir un cambio a GitHub tiene tres pasos:</p>
+<h2>Teclas que ayudan</h2>
 
-Paso | Comando | Qué hace
--- | -- | --
-1. Elegir | git add -A | Marca los archivos cambiados para guardarlos
-2. Guardar | git commit -m "mensaje" | Guarda una «foto» de los cambios en la computadora, con un mensaje que dice qué se hizo
-3. Subir | git push | Manda esa foto a GitHub
+Tecla | Para qué
+-- | --
+Flecha ↑ | Vuelve a mostrar el comando anterior (para repetirlo o corregirlo sin escribirlo de nuevo)
+Tab | Completa el nombre de un archivo o carpeta
+Shift+Insert o clic derecho → Paste | Pegar. En Git Bash, Ctrl+V muchas veces no pega
+Ctrl+C | Corta un comando que se quedó trancado. En Git Bash no copia: para copiar, seleccionar con el mouse (queda copiado solo)
+Ctrl+U | Borra todo lo escrito en el renglón
+q | Sale de los visores de git log y git diff
 
 
 <hr>
